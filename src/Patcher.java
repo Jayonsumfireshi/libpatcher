@@ -122,4 +122,4 @@ public final class Patcher {
             if (l[0] <= v && v < l[0] + l[2]) return (int) (l[1] + v - l[0]);
         throw new Fail("Bad address in dynamic section.");
     }
-}
+                }
